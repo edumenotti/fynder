@@ -1,0 +1,48 @@
+{
+  "template": "https://github.com/scverse/cookiecutter-scverse",
+  "commit": "8e1c494aa19f550fd32ac588430126f24c7effbc",
+  "checkout": null,
+  "context": {
+    "cookiecutter": {
+      "project_name": "fynder",
+      "package_name": "fynder",
+      "project_description": "Detection of mosaic loss of chromosome Y (LOY) in single-cell RNA-seq data",
+      "author_full_name": "Eduardo Menoti Silva",
+      "author_email": "menotti.edu@gmail.com",
+      "github_user": "edumenotti",
+      "github_repo": "fynder",
+      "license": "MIT License",
+      "ide_integration": true,
+      "issue_categorization": "labels",
+      "_copy_without_render": [
+        ".github/workflows/build.yaml",
+        ".github/workflows/test.yaml",
+        "docs/_templates/autosummary/**.rst"
+      ],
+      "_exclude_on_template_update": [
+        "CHANGELOG.md",
+        "LICENSE",
+        "README.md",
+        "docs/api.md",
+        "docs/api/**",
+        "docs/citation.md",
+        "docs/index.md",
+        "docs/installation.md",
+        "docs/notebooks/example.ipynb",
+        "docs/quickstart.md",
+        "docs/references.bib",
+        "docs/references.md",
+        "src/**",
+        "tests/**"
+      ],
+      "_render_devdocs": false,
+      "_jinja2_env_vars": {
+        "lstrip_blocks": true,
+        "trim_blocks": true
+      },
+      "_template": "https://github.com/scverse/cookiecutter-scverse",
+      "_commit": "8e1c494aa19f550fd32ac588430126f24c7effbc"
+    }
+  },
+  "directory": null
+}
